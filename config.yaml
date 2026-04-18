@@ -1,0 +1,64 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║  config.yaml  — AI Eye Control System v3                   ║
+# ╚══════════════════════════════════════════════════════════════╝
+
+# ── Camera ────────────────────────────────────────────────────
+camera_index:   0
+camera_width:   640
+camera_height:  480
+camera_fps:     30
+
+# ── MediaPipe model ──────────────────────────────────────────
+face_landmarker_model: "assets/face_landmarker.task"
+
+# ── Cursor ────────────────────────────────────────────────────
+# sensitivity: 1.5 means the inner 67% of your gaze range maps
+#              to the full screen. Increase if cursor doesn't
+#              reach edges. Decrease if cursor moves too fast.
+cursor_sensitivity: 1.5
+use_kalman:          true
+kalman_process_noise: 0.003   # increase for faster response
+kalman_measure_noise: 0.05    # increase for smoother (more lag)
+smoothing_window:    6
+cursor_margin_px:    0        # 0 = cursor can reach all edges
+
+# ── Blink detection ───────────────────────────────────────────
+# NOTE: thresholds are AUTO-CALIBRATED in the first 3 seconds.
+# These are fallback values if auto-calibration hasn't run yet.
+ear_threshold:          0.21
+intentional_blink_ear:  0.17
+ear_consec_frames:       2
+long_blink_sec:          1.0
+very_long_blink_sec:     2.0
+double_blink_window:     0.9
+blink_cooldown_sec:      0.5   # seconds between any two actions
+
+# ── Gaze tracking ─────────────────────────────────────────────
+min_detection_confidence: 0.7
+min_tracking_confidence:  0.7
+gaze_smoothing_alpha:     0.40  # 0=frozen, 1=instant. 0.4 is balanced
+head_pose_compensation:   true
+
+# ── Calibration ───────────────────────────────────────────────
+# 9 points recommended. Use 13 for better edge accuracy.
+calibration_points:          9
+calibration_samples_per_pt:  40   # more = more accurate
+calibration_file:            "calibration_data.json"
+use_ml_calibration:          true
+auto_recal_interval_sec:     300
+auto_recal_drift_px:         35
+
+# ── System actions ────────────────────────────────────────────
+volume_step:      5
+brightness_step:  10
+audio_feedback:   true
+
+# ── Emergency stop ────────────────────────────────────────────
+emergency_stop_hold_sec:    2.0
+emergency_corner_margin_px: 80
+
+# ── Debug / UI ────────────────────────────────────────────────
+debug_overlay:   true
+show_landmarks:  true
+show_gaze_ray:   true
+log_level:       "INFO"

@@ -1,0 +1,59 @@
+2026-04-03 13:31:44,026  [32mINFO    [0m  EyeControlSystem  Initialising subsystems…
+2026-04-03 13:31:44,983  [33mWARNING [0m  core.vision_module  MediaPipe model not found at C:\Users\ASUS\Downloads\eye_control_system_v3\eye_control\assets\assets\face_landmarker.task. Run setup_models.py to download it. Falling back to OpenCV cascade.
+2026-04-03 13:31:45,031  [32mINFO    [0m  core.vision_module  OpenCV Haar cascade backend active.
+2026-04-03 13:31:48,134  [32mINFO    [0m  core.vision_module  Camera 0 opened: 640×480 @ 30fps
+2026-04-03 13:31:48,135  [32mINFO    [0m  core.vision_module  VisionModule ready — backend: cascade
+2026-04-03 13:31:48,147  [32mINFO    [0m  core.actions  Actions ready — volume:UNAVAILABLE  brightness:OK
+2026-04-03 13:31:48,148  [32mINFO    [0m  EyeControlSystem  Backend: cascade
+2026-04-03 13:31:48,149  [32mINFO    [0m  EyeControlSystem  No calibration — launching wizard.
+2026-04-03 13:33:03,583  [32mINFO    [0m  core.calibration  Ridge Poly-2 calibration fitted on 9 points.
+2026-04-03 13:33:03,591  [32mINFO    [0m  core.calibration  Calibration saved → C:\Users\ASUS\Downloads\eye_control_system_v3\eye_control\calibration_data.json
+2026-04-03 13:33:03,592  [32mINFO    [0m  core.calibration  Calibration done — reprojection error: 718.1px
+2026-04-03 13:33:03,595  [32mINFO    [0m  EyeControlSystem  Tracking started. q=quit r=recal p=pause d=debug +/-=sens
+2026-04-03 13:33:16,260  [32mINFO    [0m  core.blink_detection  EAR auto-calibrated: baseline=1.000  threshold=0.780  intent=0.640
+2026-04-03 13:33:22,276  [32mINFO    [0m  core.cursor_control  Sensitivity → 1.6
+2026-04-03 13:33:22,392  [32mINFO    [0m  core.cursor_control  Sensitivity → 1.7
+2026-04-03 13:33:22,661  [32mINFO    [0m  core.cursor_control  Sensitivity → 1.8
+2026-04-03 13:33:22,796  [32mINFO    [0m  core.cursor_control  Sensitivity → 1.9
+2026-04-03 13:33:22,944  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.0
+2026-04-03 13:33:23,067  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.1
+2026-04-03 13:33:23,190  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.2
+2026-04-03 13:33:23,337  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.3
+2026-04-03 13:33:23,862  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.4
+2026-04-03 13:33:23,991  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.5
+2026-04-03 13:33:24,140  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.6
+2026-04-03 13:33:24,266  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.7
+2026-04-03 13:33:24,396  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.8
+2026-04-03 13:33:24,539  [32mINFO    [0m  core.cursor_control  Sensitivity → 2.9
+2026-04-03 13:33:24,680  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.0
+2026-04-03 13:33:24,797  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.1
+2026-04-03 13:33:24,940  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.2
+2026-04-03 13:33:25,069  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.3
+2026-04-03 13:33:25,213  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.4
+2026-04-03 13:33:25,339  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.5
+2026-04-03 13:33:25,476  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.6
+2026-04-03 13:33:25,615  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.7
+2026-04-03 13:33:25,741  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.8
+2026-04-03 13:33:25,865  [32mINFO    [0m  core.cursor_control  Sensitivity → 3.9
+2026-04-03 13:33:26,021  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:26,141  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:58,302  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:58,428  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:58,703  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:59,229  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:59,371  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:59,509  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:59,639  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:59,754  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:33:59,910  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:00,032  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:00,155  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:00,302  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:00,428  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:00,562  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:00,705  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:00,829  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:00,957  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:01,102  [32mINFO    [0m  core.cursor_control  Sensitivity → 4.0
+2026-04-03 13:34:13,570  [32mINFO    [0m  core.vision_module  Camera released.
+2026-04-03 13:34:13,597  [32mINFO    [0m  EyeControlSystem  Session: 145.4s  529 frames  3.6 fps
